@@ -8,3 +8,9 @@
 ・README.md作成
 
 今日からエンジニア学習開始
+## 目標
+
+・HTML
+・CSS
+・JavaScript
+・React
